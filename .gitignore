@@ -1,0 +1,16 @@
+# PyInstaller 빌드 결과물
+build/
+dist/
+*.spec
+
+# 테스트용 샘플 데이터
+테스트_엑셀/
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# 로그/결과 파일
+*.log
+결과/
+처리완료/
